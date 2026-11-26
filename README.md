@@ -2,10 +2,11 @@
   <img src="assets/banner.png" alt="rblvince: web developer, directing AI like a film crew." width="100%">
 </p>
 
-### Hi, I'm Vincent
+### Hi, I'm Vincent Robles
 
 Junior web developer in Turin. I'm finishing the **Boolean AI Web Development master**
 (December 2026) and looking for my first developer role in 2027.
+Let's talk on [LinkedIn](https://www.linkedin.com/in/vincent-robles-62b2b1330/).
 
 **How I work.** I build every day with an AI agent (Claude Code) the way a director works with a
 crew: I decide what to make, review the code it writes and correct it when it is wrong. Every
