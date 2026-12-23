@@ -12,8 +12,8 @@ Portfolio: **[rblvince.github.io](https://rblvince.github.io)** · Let's talk on
 crew: I decide what to make, review the code it writes and correct it when it is wrong. Every
 mistake goes into a project diary, so it does not happen twice.
 
-**Stack.** JavaScript · TypeScript · React · Next.js · Express · Supabase · PostgreSQL ·
-Tailwind CSS · Astro · Git
+**Stack.** JavaScript · TypeScript · React · Next.js · Express · Python · FastAPI ·
+Supabase · PostgreSQL · Tailwind CSS · Astro · Docker · AWS · Git
 
 ### Filmography
 
@@ -22,6 +22,8 @@ decisions behind the scenes, how to run it and its tests.
 
 | Project | Logline | Stack |
 |---|---|---|
+| **[Martini Shot](https://github.com/rblvince/martini-shot)** | Paste a screenplay, get the breakdown, a draggable stripboard and a printable call sheet, with free AI models and a person approving | React · Express · Prisma · AWS CDK · 197 tests |
+| **[Moviola](https://github.com/rblvince/moviola)** | Cineteca's Python twin: a REST API where Claude answers questions about the film archive, citing only the scenes it retrieved | Python · FastAPI · pgvector · Docker · 41 tests |
 | **[LendLoop](https://github.com/rblvince/lendloop)** | Neighbours lend each other tools; the server decides who may approve, return or cancel a loan, and n8n sends the reminders | Next.js · Convex · Clerk · n8n · 89 tests |
 | **[La Redazione](https://github.com/rblvince/la-redazione)** | An editorial room where a team proposes, debates, verifies and publishes, with the rules enforced by the database | Next.js · Supabase RLS · 278 tests |
 | **[Picco](https://github.com/rblvince/picco)** | Finds the moments a Twitch chat explodes and cuts them into vertical clips | React · Express · ffmpeg · 1,156 tests |
