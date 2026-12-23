@@ -26,7 +26,7 @@ decisions behind the scenes, how to run it and its tests.
 | **[Moviola](https://github.com/rblvince/moviola)** | Cineteca's Python twin: a REST API where Claude answers questions about the film archive, citing only the scenes it retrieved | Python · FastAPI · pgvector · Docker · 41 tests |
 | **[LendLoop](https://github.com/rblvince/lendloop)** | Neighbours lend each other tools; the server decides who may approve, return or cancel a loan, and n8n sends the reminders | Next.js · Convex · Clerk · n8n · 89 tests |
 | **[La Redazione](https://github.com/rblvince/la-redazione)** | An editorial room where a team proposes, debates, verifies and publishes, with the rules enforced by the database | Next.js · Supabase RLS · 278 tests |
-| **[Picco](https://github.com/rblvince/picco)** | Finds the moments a Twitch chat explodes and cuts them into vertical clips | React · Express · ffmpeg · 1,156 tests |
+| **[Picco](https://github.com/rblvince/picco)** | Finds the moments a Twitch chat explodes and cuts them into vertical clips | React · Express · ffmpeg · 1,159 tests |
 | **[La Baracca di Ultron](https://github.com/rblvince/baracca-ultron)** | A live pixel-art base that shows what an AI coding agent is doing, from real session events | Canvas · Python · React |
 | **[Cineteca](https://github.com/rblvince/cineteca)** | 50 landmark film scenes, shot by shot, searchable by an AI agent through MCP | MCP · pgvector · 74 tests |
 | **Shot Atlas** ([front end](https://github.com/rblvince/shot-atlas-react) · [API](https://github.com/rblvince/shot-atlas-express)) | A catalogue of 50 film shots, each with its frame, the feeling it gives and how to film it with a phone | React · Express · Prisma · 249 tests |
